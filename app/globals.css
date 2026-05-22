@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kakao-yellow: #FEE500;
+  --color-kakao-brown: #3C1E1E;
+  --color-kakao-bg: #bacee0;
+  --color-kakao-bubble: #ffffff;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-kakao-bg);
+    color: var(--color-kakao-brown);
+    font-family: Arial, sans-serif;
+  }
+}
